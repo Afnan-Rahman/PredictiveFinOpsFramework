@@ -1,0 +1,1 @@
+{"statusCode": 200, "body": {"result": [{"label": "LABEL_1", "score": 0.5056471228599548}], "latency_ms": 1338.6385440826416, "model_used": "huawei-noah/TinyBERT_General_4L_312D"}}
